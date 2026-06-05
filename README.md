@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Mingxiang Yang 👋
 
-<!--
-**yang-mingxiang/yang-mingxiang** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI Application Developer | LLM Engineer  
+M.S. Student @ Huazhong Agricultural University
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Featured Project
+
+### Haiant
+AI workflow platform for scientific research.
+- Local LLM inference with Llama.cpp
+- RAG knowledge base with ChromaDB
+- Agent workflow with LangGraph
+- Backend: FastAPI
+- Frontend: React
+
+## 🧠 Tech Stack
+Python · FastAPI · LangChain · LangGraph · ChromaDB · Llama.cpp · React · Docker
+
+## ✍️ Blog
+- 从零开发科研 AI 助手 Haiant
+- Llama.cpp 本地部署实践
+- ChromaDB 构建科研知识库
+
+## 📫 Contact
+GitHub: https://github.com/yang-mingxiang  
+Blog: https://yang-mingxiang.github.io  
+CSDN: https://blog.csdn.net/qq_53682472
